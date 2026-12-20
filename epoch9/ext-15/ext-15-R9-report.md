@@ -20,4 +20,8 @@ Handover (result, key-block ID, active term and membership):
 NOT CAPTURED. Key-block ID, active-term receipt and public membership receipt are not present in the supplied evidence.
 
 Read check (UTC, successes/20, median/p95, first and last heads): NOT RUN / NOT CAPTURED.
+
 Coordinated load window (if any, host observations before and after): NOT CAPTURED.
+Incident or unresolved item: Operator-reported history: initial operation on a 50 Mbps connection, later link saturation and migration to a higher-capacity connection; subsequent QUIC packet-delivery degradation was reported. Exact incident dates and assignment to this report cycle are NOT CAPTURED. Treat this as operator-reported history, not a proven root-cause finding.
+
+Clock (check-clock.py line and its UTC time): NOT CAPTURED.
